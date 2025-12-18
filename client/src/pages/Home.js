@@ -1,10 +1,8 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   Sparkles,
   MessageSquare,
-  History,
   Shield,
   BookOpen,
   ArrowRight,
@@ -82,7 +80,7 @@ export default function Home() {
             {/* Main Heading */}
             <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
               Discover Wisdom from the
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-peacock-500 to-peacock-700">
+              <span className="block text-peacock-600 bg-clip-text bg-gradient-to-r from-peacock-500 to-peacock-700">
                 Bhagavad Gita
               </span>
             </h1>

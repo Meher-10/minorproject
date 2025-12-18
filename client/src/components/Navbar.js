@@ -64,7 +64,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-3">
             {isAuthenticated ? (
               <>
-                <div className="flex items-center gap-2 px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 rounded-lg">
+                <div onClick={() => navigate("/profile")} className="flex items-center gap-2 px-4 py-2 text-sm font-medium text-gray-700 bg-gray-100 rounded-lg cursor-pointer">
                   <User className="h-4 w-4" />
                   <span>{user?.username || 'User'}</span>
                 </div>
