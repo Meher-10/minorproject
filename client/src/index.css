@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* devotional vibe base styles */
+:root { color-scheme: light; }
+body { @apply bg-amber-50/40 text-slate-800; }
