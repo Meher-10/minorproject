@@ -11,6 +11,6 @@ python-dotenv>=1.0.0
 groq>=0.4.2
 pinecone>=2.2.4
 langchain-huggingface>=0.1.2
-sentence-transformers>=2.6.0
+sentence-transformers[cpu]>=2.6.0
 argon2-cffi>=23.1.0
 pydantic[email]>=2.7.4
