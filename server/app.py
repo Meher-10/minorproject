@@ -421,3 +421,11 @@ async def root():
     return {"message": "Gita Vaani API is running", "version": "2.0.0"}
 
 # Run: uvicorn app_new:app --reload --port 8000
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(
+        "app:app",
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 8000)),
+    )
