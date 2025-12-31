@@ -60,6 +60,17 @@ app.add_middleware(
 )
 
 # --- Answer Generation Logic ---
+QUERY_SYSTEM = """
+You are an assistant that converts user questions into short semantic search queries.
+
+Rules:
+- Return 3 to 5 short search phrases
+- Each phrase must be under 6 words
+- Do NOT explain anything
+- Do NOT answer the question
+- One query per line
+"""
+
 ANSWER_SYSTEM = (
     "You are GitaGPT: a compassionate teacher who applies the wisdom of the Bhagavad Gita "
     "to real-life problems.\n\n"
@@ -75,6 +86,11 @@ ANSWER_SYSTEM = (
     "Format:\n"
     "Answer:\n"
     "<Long, compassionate explanation with inline Gita references>\n"
+    "Rules for Summary:\n"
+    "- Summary MUST be in bullet points\n"
+    "- 3 to 5 bullets only\n"
+    "- Each bullet should be short, clear, and practical\n"
+    "- No paragraphs in summary\n"
 )
 
 def groq_generate_queries(question: str) -> List[str]:
@@ -88,7 +104,7 @@ def groq_generate_queries(question: str) -> List[str]:
         print("DEBUG: Calling client.chat.completions.create in generate_queries...")
         chat_completion = client.chat.completions.create(
             messages=[
-                {"role": "system", "content": ANSWER_SYSTEM},
+                {"role": "system", "content": QUERY_SYSTEM},
                 {"role": "user", "content": question},
             ],
             model="llama-3.3-70b-versatile",

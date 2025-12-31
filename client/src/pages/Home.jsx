@@ -79,7 +79,7 @@ export default function Home() {
 
             {/* Main Heading */}
             <h1 className="text-5xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
-              Discover Wisdom from the
+              Resolving Modern Stress Through Timeless Scriptures using gitavani
               <span className="block text-peacock-600 bg-clip-text bg-gradient-to-r from-peacock-500 to-peacock-700">
                 Bhagavad Gita
               </span>
